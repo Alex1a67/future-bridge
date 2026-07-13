@@ -1,0 +1,2002 @@
+[
+    {
+        "id": "B001",
+        "type": "bakat",
+        "kategori": "verbal",
+        "skenario": "Bacalah pernyataan berikut: 'Semua atlet adalah orang yang disiplin. Budi adalah atlet.' Kesimpulan mana yang PASTI benar?",
+        "opsi": [
+            {
+                "label": "A",
+                "teks": "Budi adalah orang yang disiplin",
+                "benar": true,
+                "skor": {
+                    "verbal": 3
+                }
+            },
+            {
+                "label": "B",
+                "teks": "Semua orang disiplin adalah atlet",
+                "benar": false,
+                "skor": {
+                    "verbal": 0
+                }
+            },
+            {
+                "label": "C",
+                "teks": "Budi suka olahraga",
+                "benar": false,
+                "skor": {
+                    "verbal": 0
+                }
+            },
+            {
+                "label": "D",
+                "teks": "Tidak bisa disimpulkan apa-apa",
+                "benar": false,
+                "skor": {
+                    "verbal": 0
+                }
+            }
+        ]
+    },
+    {
+        "id": "B002",
+        "type": "bakat",
+        "kategori": "numerik",
+        "skenario": "Kamu berjualan kue. Hari pertama terjual 12 kue, hari kedua 24 kue, hari ketiga 48 kue. Jika pola ini berlanjut, berapa kue yang terjual di hari kelima?",
+        "opsi": [
+            {
+                "label": "A",
+                "teks": "96 kue",
+                "benar": false,
+                "skor": {
+                    "numerik": 0
+                }
+            },
+            {
+                "label": "B",
+                "teks": "144 kue",
+                "benar": false,
+                "skor": {
+                    "numerik": 0
+                }
+            },
+            {
+                "label": "C",
+                "teks": "192 kue",
+                "benar": true,
+                "skor": {
+                    "numerik": 3
+                }
+            },
+            {
+                "label": "D",
+                "teks": "256 kue",
+                "benar": false,
+                "skor": {
+                    "numerik": 0
+                }
+            }
+        ]
+    },
+    {
+        "id": "B003",
+        "type": "bakat",
+        "kategori": "abstrak",
+        "skenario": "Perhatikan pola berikut: ● ○ ○ | ● ● ○ | ● ● ● | ___. Apa yang mengisi bagian kosong?",
+        "opsi": [
+            {
+                "label": "A",
+                "teks": "● ○ ○ ○",
+                "benar": false,
+                "skor": {
+                    "abstrak": 0
+                }
+            },
+            {
+                "label": "B",
+                "teks": "● ● ● ●",
+                "benar": true,
+                "skor": {
+                    "abstrak": 3
+                }
+            },
+            {
+                "label": "C",
+                "teks": "○ ○ ○ ○",
+                "benar": false,
+                "skor": {
+                    "abstrak": 0
+                }
+            },
+            {
+                "label": "D",
+                "teks": "● ● ○ ○",
+                "benar": false,
+                "skor": {
+                    "abstrak": 0
+                }
+            }
+        ]
+    },
+    {
+        "id": "B004",
+        "type": "bakat",
+        "kategori": "spasial",
+        "skenario": "Sebuah kubus memiliki 6 sisi dengan warna berbeda. Jika kamu melihat dari atas dan tampak warna merah, dari depan tampak biru — warna apa yang ada di bawah jika dari kanan tampak kuning?",
+        "opsi": [
+            {
+                "label": "A",
+                "teks": "Hijau",
+                "benar": false,
+                "skor": {
+                    "spasial": 0
+                }
+            },
+            {
+                "label": "B",
+                "teks": "Oranye",
+                "benar": false,
+                "skor": {
+                    "spasial": 0
+                }
+            },
+            {
+                "label": "C",
+                "teks": "Tidak bisa ditentukan dari info yang ada",
+                "benar": true,
+                "skor": {
+                    "spasial": 3
+                }
+            },
+            {
+                "label": "D",
+                "teks": "Merah",
+                "benar": false,
+                "skor": {
+                    "spasial": 0
+                }
+            }
+        ]
+    },
+    {
+        "id": "B005",
+        "type": "bakat",
+        "kategori": "verbal",
+        "skenario": "Kamu membaca artikel: 'Meskipun teknologi berkembang pesat, literasi membaca di kalangan remaja justru menurun.' Pernyataan mana yang PALING SESUAI dengan isi artikel?",
+        "opsi": [
+            {
+                "label": "A",
+                "teks": "Teknologi menyebabkan remaja malas membaca",
+                "benar": false,
+                "skor": {
+                    "verbal": 1
+                }
+            },
+            {
+                "label": "B",
+                "teks": "Ada hubungan terbalik antara perkembangan teknologi dan minat baca remaja",
+                "benar": true,
+                "skor": {
+                    "verbal": 3
+                }
+            },
+            {
+                "label": "C",
+                "teks": "Remaja lebih pintar dari generasi sebelumnya karena teknologi",
+                "benar": false,
+                "skor": {
+                    "verbal": 0
+                }
+            },
+            {
+                "label": "D",
+                "teks": "Literasi membaca tidak penting di era teknologi",
+                "benar": false,
+                "skor": {
+                    "verbal": 0
+                }
+            }
+        ]
+    },
+    {
+        "id": "B006",
+        "type": "bakat",
+        "kategori": "numerik",
+        "skenario": "Di kelasmu ada 30 siswa. 60% suka matematika, 40% suka seni, dan 20% suka keduanya. Berapa siswa yang tidak suka keduanya?",
+        "opsi": [
+            {
+                "label": "A",
+                "teks": "4 siswa",
+                "benar": false,
+                "skor": {
+                    "numerik": 0
+                }
+            },
+            {
+                "label": "B",
+                "teks": "6 siswa",
+                "benar": true,
+                "skor": {
+                    "numerik": 3
+                }
+            },
+            {
+                "label": "C",
+                "teks": "8 siswa",
+                "benar": false,
+                "skor": {
+                    "numerik": 0
+                }
+            },
+            {
+                "label": "D",
+                "teks": "10 siswa",
+                "benar": false,
+                "skor": {
+                    "numerik": 0
+                }
+            }
+        ]
+    },
+    {
+        "id": "B007",
+        "type": "bakat",
+        "kategori": "abstrak",
+        "skenario": "Dalam sebuah kode rahasia: A=2, B=4, C=6. Jika pola ini berlanjut, kata 'CAB' dalam kode adalah...",
+        "opsi": [
+            {
+                "label": "A",
+                "teks": "6-2-4",
+                "benar": true,
+                "skor": {
+                    "abstrak": 3
+                }
+            },
+            {
+                "label": "B",
+                "teks": "3-1-2",
+                "benar": false,
+                "skor": {
+                    "abstrak": 0
+                }
+            },
+            {
+                "label": "C",
+                "teks": "6-4-2",
+                "benar": false,
+                "skor": {
+                    "abstrak": 0
+                }
+            },
+            {
+                "label": "D",
+                "teks": "2-4-6",
+                "benar": false,
+                "skor": {
+                    "abstrak": 0
+                }
+            }
+        ]
+    },
+    {
+        "id": "B008",
+        "type": "bakat",
+        "kategori": "spasial",
+        "skenario": "Kamu berjalan: 3 langkah ke utara, 4 langkah ke timur, lalu 3 langkah ke selatan. Kamu sekarang berada di mana relatif terhadap titik awal?",
+        "opsi": [
+            {
+                "label": "A",
+                "teks": "4 langkah ke timur dari titik awal",
+                "benar": true,
+                "skor": {
+                    "spasial": 3
+                }
+            },
+            {
+                "label": "B",
+                "teks": "Kembali ke titik awal",
+                "benar": false,
+                "skor": {
+                    "spasial": 0
+                }
+            },
+            {
+                "label": "C",
+                "teks": "3 langkah ke utara dan 4 ke timur",
+                "benar": false,
+                "skor": {
+                    "spasial": 0
+                }
+            },
+            {
+                "label": "D",
+                "teks": "7 langkah dari titik awal",
+                "benar": false,
+                "skor": {
+                    "spasial": 0
+                }
+            }
+        ]
+    },
+    {
+        "id": "B009",
+        "type": "bakat",
+        "kategori": "verbal",
+        "skenario": "Pilih kata yang PALING TEPAT untuk mengisi kalimat: 'Keputusan itu diambil secara ___ tanpa mempertimbangkan dampaknya.'",
+        "opsi": [
+            {
+                "label": "A",
+                "teks": "Impulsif",
+                "benar": true,
+                "skor": {
+                    "verbal": 3
+                }
+            },
+            {
+                "label": "B",
+                "teks": "Kolektif",
+                "benar": false,
+                "skor": {
+                    "verbal": 0
+                }
+            },
+            {
+                "label": "C",
+                "teks": "Selektif",
+                "benar": false,
+                "skor": {
+                    "verbal": 0
+                }
+            },
+            {
+                "label": "D",
+                "teks": "Progressif",
+                "benar": false,
+                "skor": {
+                    "verbal": 0
+                }
+            }
+        ]
+    },
+    {
+        "id": "B010",
+        "type": "bakat",
+        "kategori": "numerik",
+        "skenario": "Harga baju diskon 25%, lalu diskon tambahan 20% dari harga setelah diskon pertama. Berapa total diskon sebenarnya dari harga awal?",
+        "opsi": [
+            {
+                "label": "A",
+                "teks": "40%",
+                "benar": true,
+                "skor": {
+                    "numerik": 3
+                }
+            },
+            {
+                "label": "B",
+                "teks": "45%",
+                "benar": false,
+                "skor": {
+                    "numerik": 0
+                }
+            },
+            {
+                "label": "C",
+                "teks": "43%",
+                "benar": false,
+                "skor": {
+                    "numerik": 0
+                }
+            },
+            {
+                "label": "D",
+                "teks": "35%",
+                "benar": false,
+                "skor": {
+                    "numerik": 0
+                }
+            }
+        ]
+    },
+    {
+        "id": "B011",
+        "type": "bakat",
+        "kategori": "abstrak",
+        "skenario": "Deret angka: 3, 6, 12, 24, 48, ___. Angka berikutnya adalah?",
+        "opsi": [
+            {
+                "label": "A",
+                "teks": "72",
+                "benar": false,
+                "skor": {
+                    "abstrak": 0
+                }
+            },
+            {
+                "label": "B",
+                "teks": "96",
+                "benar": true,
+                "skor": {
+                    "abstrak": 3
+                }
+            },
+            {
+                "label": "C",
+                "teks": "84",
+                "benar": false,
+                "skor": {
+                    "abstrak": 0
+                }
+            },
+            {
+                "label": "D",
+                "teks": "100",
+                "benar": false,
+                "skor": {
+                    "abstrak": 0
+                }
+            }
+        ]
+    },
+    {
+        "id": "B012",
+        "type": "bakat",
+        "kategori": "verbal",
+        "skenario": "Kalimat mana yang menggunakan kata 'efektif' dengan BENAR?",
+        "opsi": [
+            {
+                "label": "A",
+                "teks": "Obat ini sangat efektif untuk menyembuhkan batuk dalam 2 hari",
+                "benar": true,
+                "skor": {
+                    "verbal": 3
+                }
+            },
+            {
+                "label": "B",
+                "teks": "Dia bekerja dengan sangat efektif sehingga tidak boros waktu",
+                "benar": false,
+                "skor": {
+                    "verbal": 1
+                }
+            },
+            {
+                "label": "C",
+                "teks": "Metode belajar yang efektif adalah yang tidak memerlukan biaya",
+                "benar": false,
+                "skor": {
+                    "verbal": 0
+                }
+            },
+            {
+                "label": "D",
+                "teks": "Rapat yang efektif selalu berlangsung lebih dari 2 jam",
+                "benar": false,
+                "skor": {
+                    "verbal": 0
+                }
+            }
+        ]
+    },
+    {
+        "id": "B013",
+        "type": "bakat",
+        "kategori": "spasial",
+        "skenario": "Sebuah kertas persegi dilipat dua kali menjadi persegi lebih kecil, lalu sudut kanan atas digunting. Ketika dibuka, berapa lubang yang ada?",
+        "opsi": [
+            {
+                "label": "A",
+                "teks": "1 lubang",
+                "benar": false,
+                "skor": {
+                    "spasial": 0
+                }
+            },
+            {
+                "label": "B",
+                "teks": "2 lubang",
+                "benar": false,
+                "skor": {
+                    "spasial": 0
+                }
+            },
+            {
+                "label": "C",
+                "teks": "4 lubang",
+                "benar": true,
+                "skor": {
+                    "spasial": 3
+                }
+            },
+            {
+                "label": "D",
+                "teks": "3 lubang",
+                "benar": false,
+                "skor": {
+                    "spasial": 0
+                }
+            }
+        ]
+    },
+    {
+        "id": "B014",
+        "type": "bakat",
+        "kategori": "numerik",
+        "skenario": "Sebuah tangki berisi 200 liter air. Setiap jam, 30 liter masuk dan 15 liter keluar. Setelah 8 jam, berapa liter air dalam tangki?",
+        "opsi": [
+            {
+                "label": "A",
+                "teks": "280 liter",
+                "benar": false,
+                "skor": {
+                    "numerik": 0
+                }
+            },
+            {
+                "label": "B",
+                "teks": "320 liter",
+                "benar": true,
+                "skor": {
+                    "numerik": 3
+                }
+            },
+            {
+                "label": "C",
+                "teks": "340 liter",
+                "benar": false,
+                "skor": {
+                    "numerik": 0
+                }
+            },
+            {
+                "label": "D",
+                "teks": "360 liter",
+                "benar": false,
+                "skor": {
+                    "numerik": 0
+                }
+            }
+        ]
+    },
+    {
+        "id": "B015",
+        "type": "bakat",
+        "kategori": "abstrak",
+        "skenario": "Jika RUMAH = 85, MEJA = 42, maka BUKU = ?",
+        "opsi": [
+            {
+                "label": "A",
+                "teks": "32",
+                "benar": false,
+                "skor": {
+                    "abstrak": 0
+                }
+            },
+            {
+                "label": "B",
+                "teks": "44",
+                "benar": false,
+                "skor": {
+                    "abstrak": 0
+                }
+            },
+            {
+                "label": "C",
+                "teks": "40",
+                "benar": true,
+                "skor": {
+                    "abstrak": 3
+                }
+            },
+            {
+                "label": "D",
+                "teks": "36",
+                "benar": false,
+                "skor": {
+                    "abstrak": 0
+                }
+            }
+        ]
+    },
+    {
+        "id": "B016",
+        "type": "bakat",
+        "kategori": "verbal",
+        "skenario": "'Prokrastinasi' artinya paling mendekati...",
+        "opsi": [
+            {
+                "label": "A",
+                "teks": "Kebiasaan menunda-nunda pekerjaan",
+                "benar": true,
+                "skor": {
+                    "verbal": 3
+                }
+            },
+            {
+                "label": "B",
+                "teks": "Kemampuan bekerja di bawah tekanan",
+                "benar": false,
+                "skor": {
+                    "verbal": 0
+                }
+            },
+            {
+                "label": "C",
+                "teks": "Proses pengambilan keputusan cepat",
+                "benar": false,
+                "skor": {
+                    "verbal": 0
+                }
+            },
+            {
+                "label": "D",
+                "teks": "Sikap perfeksionis yang berlebihan",
+                "benar": false,
+                "skor": {
+                    "verbal": 0
+                }
+            }
+        ]
+    },
+    {
+        "id": "B017",
+        "type": "bakat",
+        "kategori": "spasial",
+        "skenario": "Bayangkan sebuah kubus. Kamu melihatnya dari depan-kanan-atas sekaligus. Berapa sisi kubus yang bisa kamu lihat?",
+        "opsi": [
+            {
+                "label": "A",
+                "teks": "1 sisi",
+                "benar": false,
+                "skor": {
+                    "spasial": 0
+                }
+            },
+            {
+                "label": "B",
+                "teks": "2 sisi",
+                "benar": false,
+                "skor": {
+                    "spasial": 0
+                }
+            },
+            {
+                "label": "C",
+                "teks": "3 sisi",
+                "benar": true,
+                "skor": {
+                    "spasial": 3
+                }
+            },
+            {
+                "label": "D",
+                "teks": "4 sisi",
+                "benar": false,
+                "skor": {
+                    "spasial": 0
+                }
+            }
+        ]
+    },
+    {
+        "id": "B018",
+        "type": "bakat",
+        "kategori": "numerik",
+        "skenario": "Dalam 3 tahun, umur Ani akan dua kali umur Budi sekarang. Budi sekarang berumur 8 tahun. Berapa umur Ani sekarang?",
+        "opsi": [
+            {
+                "label": "A",
+                "teks": "11 tahun",
+                "benar": false,
+                "skor": {
+                    "numerik": 0
+                }
+            },
+            {
+                "label": "B",
+                "teks": "13 tahun",
+                "benar": true,
+                "skor": {
+                    "numerik": 3
+                }
+            },
+            {
+                "label": "C",
+                "teks": "16 tahun",
+                "benar": false,
+                "skor": {
+                    "numerik": 0
+                }
+            },
+            {
+                "label": "D",
+                "teks": "19 tahun",
+                "benar": false,
+                "skor": {
+                    "numerik": 0
+                }
+            }
+        ]
+    },
+    {
+        "id": "B019",
+        "type": "bakat",
+        "kategori": "abstrak",
+        "skenario": "▲ ▲ ▼ | ▲ ▼ ▼ | ▼ ▼ ▼ | ___. Pola selanjutnya adalah?",
+        "opsi": [
+            {
+                "label": "A",
+                "teks": "▲ ▲ ▲",
+                "benar": false,
+                "skor": {
+                    "abstrak": 0
+                }
+            },
+            {
+                "label": "B",
+                "teks": "▼ ▲ ▲",
+                "benar": false,
+                "skor": {
+                    "abstrak": 0
+                }
+            },
+            {
+                "label": "C",
+                "teks": "▲ ▲ ▼",
+                "benar": false,
+                "skor": {
+                    "abstrak": 0
+                }
+            },
+            {
+                "label": "D",
+                "teks": "▲ ▼ ▼",
+                "benar": true,
+                "skor": {
+                    "abstrak": 3
+                }
+            }
+        ]
+    },
+    {
+        "id": "B020",
+        "type": "bakat",
+        "kategori": "verbal",
+        "skenario": "Kalimat berikut ini mengandung kesalahan logika: 'Karena hujan turun, jalan pasti basah. Jalan basah, jadi pasti hujan.' Apa yang salah?",
+        "opsi": [
+            {
+                "label": "A",
+                "teks": "Tidak ada yang salah, kesimpulannya valid",
+                "benar": false,
+                "skor": {
+                    "verbal": 0
+                }
+            },
+            {
+                "label": "B",
+                "teks": "Jalan bisa basah karena sebab lain selain hujan",
+                "benar": true,
+                "skor": {
+                    "verbal": 3
+                }
+            },
+            {
+                "label": "C",
+                "teks": "Hujan tidak selalu membuat jalan basah",
+                "benar": false,
+                "skor": {
+                    "verbal": 1
+                }
+            },
+            {
+                "label": "D",
+                "teks": "Kalimat pertama sudah salah",
+                "benar": false,
+                "skor": {
+                    "verbal": 0
+                }
+            }
+        ]
+    },
+    {
+        "id": "B021",
+        "type": "bakat",
+        "kategori": "spasial",
+        "skenario": "Kamu memegang peta dan menghadap ke selatan. Kamu memutar badan 90 derajat ke kiri. Sekarang kamu menghadap ke arah mana?",
+        "opsi": [
+            {
+                "label": "A",
+                "teks": "Utara",
+                "benar": false,
+                "skor": {
+                    "spasial": 0
+                }
+            },
+            {
+                "label": "B",
+                "teks": "Timur",
+                "benar": true,
+                "skor": {
+                    "spasial": 3
+                }
+            },
+            {
+                "label": "C",
+                "teks": "Barat",
+                "benar": false,
+                "skor": {
+                    "spasial": 0
+                }
+            },
+            {
+                "label": "D",
+                "teks": "Tenggara",
+                "benar": false,
+                "skor": {
+                    "spasial": 0
+                }
+            }
+        ]
+    },
+    {
+        "id": "B022",
+        "type": "bakat",
+        "kategori": "numerik",
+        "skenario": "Sebuah toko menjual 3 produk. Produk A laku 2x lebih banyak dari B. Produk C laku setengah dari B. Jika total terjual 140 unit, berapa unit produk A yang terjual?",
+        "opsi": [
+            {
+                "label": "A",
+                "teks": "70 unit",
+                "benar": false,
+                "skor": {
+                    "numerik": 0
+                }
+            },
+            {
+                "label": "B",
+                "teks": "80 unit",
+                "benar": true,
+                "skor": {
+                    "numerik": 3
+                }
+            },
+            {
+                "label": "C",
+                "teks": "60 unit",
+                "benar": false,
+                "skor": {
+                    "numerik": 0
+                }
+            },
+            {
+                "label": "D",
+                "teks": "90 unit",
+                "benar": false,
+                "skor": {
+                    "numerik": 0
+                }
+            }
+        ]
+    },
+    {
+        "id": "B023",
+        "type": "bakat",
+        "kategori": "abstrak",
+        "skenario": "Deret: 1, 1, 2, 3, 5, 8, 13, ___. Angka berikutnya?",
+        "opsi": [
+            {
+                "label": "A",
+                "teks": "18",
+                "benar": false,
+                "skor": {
+                    "abstrak": 0
+                }
+            },
+            {
+                "label": "B",
+                "teks": "20",
+                "benar": false,
+                "skor": {
+                    "abstrak": 0
+                }
+            },
+            {
+                "label": "C",
+                "teks": "21",
+                "benar": true,
+                "skor": {
+                    "abstrak": 3
+                }
+            },
+            {
+                "label": "D",
+                "teks": "24",
+                "benar": false,
+                "skor": {
+                    "abstrak": 0
+                }
+            }
+        ]
+    },
+    {
+        "id": "B024",
+        "type": "bakat",
+        "kategori": "verbal",
+        "skenario": "Bacalah: 'Semua kucing adalah hewan. Beberapa hewan hidup di air.' Kesimpulan mana yang PASTI benar?",
+        "opsi": [
+            {
+                "label": "A",
+                "teks": "Beberapa kucing hidup di air",
+                "benar": false,
+                "skor": {
+                    "verbal": 0
+                }
+            },
+            {
+                "label": "B",
+                "teks": "Semua hewan adalah kucing",
+                "benar": false,
+                "skor": {
+                    "verbal": 0
+                }
+            },
+            {
+                "label": "C",
+                "teks": "Tidak ada kesimpulan pasti yang bisa diambil tentang kucing dan air",
+                "benar": true,
+                "skor": {
+                    "verbal": 3
+                }
+            },
+            {
+                "label": "D",
+                "teks": "Kucing tidak bisa hidup di air",
+                "benar": false,
+                "skor": {
+                    "verbal": 0
+                }
+            }
+        ]
+    },
+    {
+        "id": "B025",
+        "type": "bakat",
+        "kategori": "spasial",
+        "skenario": "Bayangkan huruf 'F' dicerminkan secara horizontal (dicermin ke kiri-kanan). Hasilnya paling mirip dengan...",
+        "opsi": [
+            {
+                "label": "A",
+                "teks": "F normal",
+                "benar": false,
+                "skor": {
+                    "spasial": 0
+                }
+            },
+            {
+                "label": "B",
+                "teks": "F terbalik menghadap kiri",
+                "benar": true,
+                "skor": {
+                    "spasial": 3
+                }
+            },
+            {
+                "label": "C",
+                "teks": "F terbalik ke bawah",
+                "benar": false,
+                "skor": {
+                    "spasial": 0
+                }
+            },
+            {
+                "label": "D",
+                "teks": "F diputar 180 derajat",
+                "benar": false,
+                "skor": {
+                    "spasial": 0
+                }
+            }
+        ]
+    },
+    {
+        "id": "B026",
+        "type": "bakat",
+        "kategori": "numerik",
+        "skenario": "Rata-rata nilai 5 siswa adalah 75. Ketika 1 siswa baru bergabung dengan nilai 90, berapa rata-rata nilai baru?",
+        "opsi": [
+            {
+                "label": "A",
+                "teks": "77.5",
+                "benar": true,
+                "skor": {
+                    "numerik": 3
+                }
+            },
+            {
+                "label": "B",
+                "teks": "80",
+                "benar": false,
+                "skor": {
+                    "numerik": 0
+                }
+            },
+            {
+                "label": "C",
+                "teks": "78",
+                "benar": false,
+                "skor": {
+                    "numerik": 0
+                }
+            },
+            {
+                "label": "D",
+                "teks": "82.5",
+                "benar": false,
+                "skor": {
+                    "numerik": 0
+                }
+            }
+        ]
+    },
+    {
+        "id": "B027",
+        "type": "bakat",
+        "kategori": "abstrak",
+        "skenario": "Jika semua A adalah B, dan semua B adalah C, maka...",
+        "opsi": [
+            {
+                "label": "A",
+                "teks": "Semua C adalah A",
+                "benar": false,
+                "skor": {
+                    "abstrak": 0
+                }
+            },
+            {
+                "label": "B",
+                "teks": "Semua A adalah C",
+                "benar": true,
+                "skor": {
+                    "abstrak": 3
+                }
+            },
+            {
+                "label": "C",
+                "teks": "Beberapa C adalah A",
+                "benar": false,
+                "skor": {
+                    "abstrak": 1
+                }
+            },
+            {
+                "label": "D",
+                "teks": "Tidak bisa disimpulkan",
+                "benar": false,
+                "skor": {
+                    "abstrak": 0
+                }
+            }
+        ]
+    },
+    {
+        "id": "B028",
+        "type": "bakat",
+        "kategori": "verbal",
+        "skenario": "Kata mana yang BERLAWANAN makna dengan 'ambigu'?",
+        "opsi": [
+            {
+                "label": "A",
+                "teks": "Membingungkan",
+                "benar": false,
+                "skor": {
+                    "verbal": 0
+                }
+            },
+            {
+                "label": "B",
+                "teks": "Jelas",
+                "benar": true,
+                "skor": {
+                    "verbal": 3
+                }
+            },
+            {
+                "label": "C",
+                "teks": "Samar",
+                "benar": false,
+                "skor": {
+                    "verbal": 0
+                }
+            },
+            {
+                "label": "D",
+                "teks": "Kompleks",
+                "benar": false,
+                "skor": {
+                    "verbal": 0
+                }
+            }
+        ]
+    },
+    {
+        "id": "B029",
+        "type": "bakat",
+        "kategori": "spasial",
+        "skenario": "Jika kamu berdiri di pusat sebuah jam dinding dan menghadap angka 12, angka 3 ada di sebelah mana?",
+        "opsi": [
+            {
+                "label": "A",
+                "teks": "Kiri",
+                "benar": false,
+                "skor": {
+                    "spasial": 0
+                }
+            },
+            {
+                "label": "B",
+                "teks": "Kanan",
+                "benar": true,
+                "skor": {
+                    "spasial": 3
+                }
+            },
+            {
+                "label": "C",
+                "teks": "Belakang",
+                "benar": false,
+                "skor": {
+                    "spasial": 0
+                }
+            },
+            {
+                "label": "D",
+                "teks": "Depan",
+                "benar": false,
+                "skor": {
+                    "spasial": 0
+                }
+            }
+        ]
+    },
+    {
+        "id": "B030",
+        "type": "bakat",
+        "kategori": "numerik",
+        "skenario": "Sebuah mobil menempuh 240 km dalam 3 jam. Dengan kecepatan yang sama, berapa jam untuk menempuh 400 km?",
+        "opsi": [
+            {
+                "label": "A",
+                "teks": "4 jam",
+                "benar": false,
+                "skor": {
+                    "numerik": 0
+                }
+            },
+            {
+                "label": "B",
+                "teks": "4.5 jam",
+                "benar": false,
+                "skor": {
+                    "numerik": 0
+                }
+            },
+            {
+                "label": "C",
+                "teks": "5 jam",
+                "benar": true,
+                "skor": {
+                    "numerik": 3
+                }
+            },
+            {
+                "label": "D",
+                "teks": "5.5 jam",
+                "benar": false,
+                "skor": {
+                    "numerik": 0
+                }
+            }
+        ]
+    },
+    {
+        "id": "B031",
+        "type": "bakat",
+        "kategori": "verbal",
+        "skenario": "Lengkapi analogi berikut: BUKU : MEMBACA = SENDOK : ...?",
+        "opsi": [
+            {
+                "label": "A",
+                "teks": "Memasak",
+                "benar": false,
+                "skor": {
+                    "verbal": 0
+                }
+            },
+            {
+                "label": "B",
+                "teks": "Makan",
+                "benar": true,
+                "skor": {
+                    "verbal": 3
+                }
+            },
+            {
+                "label": "C",
+                "teks": "Dapur",
+                "benar": false,
+                "skor": {
+                    "verbal": 0
+                }
+            },
+            {
+                "label": "D",
+                "teks": "Logam",
+                "benar": false,
+                "skor": {
+                    "verbal": 0
+                }
+            }
+        ]
+    },
+    {
+        "id": "B032",
+        "type": "bakat",
+        "kategori": "verbal",
+        "skenario": "Bacalah: 'Tidak ada siswa kelas 9B yang terlambat hari ini. Rani terlambat hari ini.' Kesimpulan mana yang PASTI benar?",
+        "opsi": [
+            {
+                "label": "A",
+                "teks": "Rani bukan siswa kelas 9B",
+                "benar": true,
+                "skor": {
+                    "verbal": 3
+                }
+            },
+            {
+                "label": "B",
+                "teks": "Rani siswa kelas 9A",
+                "benar": false,
+                "skor": {
+                    "verbal": 0
+                }
+            },
+            {
+                "label": "C",
+                "teks": "Rani sering terlambat",
+                "benar": false,
+                "skor": {
+                    "verbal": 0
+                }
+            },
+            {
+                "label": "D",
+                "teks": "Kelas 9B libur hari ini",
+                "benar": false,
+                "skor": {
+                    "verbal": 0
+                }
+            }
+        ]
+    },
+    {
+        "id": "B033",
+        "type": "bakat",
+        "kategori": "verbal",
+        "skenario": "Manakah kata yang maknanya PALING BERBEDA dari kata-kata lain dalam kelompok ini: cepat, gesit, lincah, malas?",
+        "opsi": [
+            {
+                "label": "A",
+                "teks": "Cepat",
+                "benar": false,
+                "skor": {
+                    "verbal": 0
+                }
+            },
+            {
+                "label": "B",
+                "teks": "Gesit",
+                "benar": false,
+                "skor": {
+                    "verbal": 0
+                }
+            },
+            {
+                "label": "C",
+                "teks": "Lincah",
+                "benar": false,
+                "skor": {
+                    "verbal": 0
+                }
+            },
+            {
+                "label": "D",
+                "teks": "Malas",
+                "benar": true,
+                "skor": {
+                    "verbal": 3
+                }
+            }
+        ]
+    },
+    {
+        "id": "B034",
+        "type": "bakat",
+        "kategori": "verbal",
+        "skenario": "Sebuah paragraf berbunyi: 'Meskipun harganya mahal, banyak orang tetap membeli produk itu karena kualitasnya terjamin.' Apa gagasan utama paragraf tersebut?",
+        "opsi": [
+            {
+                "label": "A",
+                "teks": "Produk itu murah",
+                "benar": false,
+                "skor": {
+                    "verbal": 0
+                }
+            },
+            {
+                "label": "B",
+                "teks": "Kualitas membuat orang rela membayar mahal",
+                "benar": true,
+                "skor": {
+                    "verbal": 3
+                }
+            },
+            {
+                "label": "C",
+                "teks": "Orang tidak suka produk mahal",
+                "benar": false,
+                "skor": {
+                    "verbal": 0
+                }
+            },
+            {
+                "label": "D",
+                "teks": "Produk itu tidak laku",
+                "benar": false,
+                "skor": {
+                    "verbal": 0
+                }
+            }
+        ]
+    },
+    {
+        "id": "B035",
+        "type": "bakat",
+        "kategori": "verbal",
+        "skenario": "'Optimis' berkebalikan makna dengan kata...?",
+        "opsi": [
+            {
+                "label": "A",
+                "teks": "Pesimis",
+                "benar": true,
+                "skor": {
+                    "verbal": 3
+                }
+            },
+            {
+                "label": "B",
+                "teks": "Realistis",
+                "benar": false,
+                "skor": {
+                    "verbal": 0
+                }
+            },
+            {
+                "label": "C",
+                "teks": "Idealis",
+                "benar": false,
+                "skor": {
+                    "verbal": 0
+                }
+            },
+            {
+                "label": "D",
+                "teks": "Ambisius",
+                "benar": false,
+                "skor": {
+                    "verbal": 0
+                }
+            }
+        ]
+    },
+    {
+        "id": "B036",
+        "type": "bakat",
+        "kategori": "numerik",
+        "skenario": "Sebuah baju berharga Rp150.000 didiskon 20%. Berapa harga yang harus dibayar?",
+        "opsi": [
+            {
+                "label": "A",
+                "teks": "Rp100.000",
+                "benar": false,
+                "skor": {
+                    "numerik": 0
+                }
+            },
+            {
+                "label": "B",
+                "teks": "Rp110.000",
+                "benar": false,
+                "skor": {
+                    "numerik": 0
+                }
+            },
+            {
+                "label": "C",
+                "teks": "Rp120.000",
+                "benar": true,
+                "skor": {
+                    "numerik": 3
+                }
+            },
+            {
+                "label": "D",
+                "teks": "Rp130.000",
+                "benar": false,
+                "skor": {
+                    "numerik": 0
+                }
+            }
+        ]
+    },
+    {
+        "id": "B037",
+        "type": "bakat",
+        "kategori": "numerik",
+        "skenario": "Perbandingan uang jajan Andi dan Beni adalah 3:5. Jika total uang mereka Rp160.000, berapa uang Beni?",
+        "opsi": [
+            {
+                "label": "A",
+                "teks": "Rp60.000",
+                "benar": false,
+                "skor": {
+                    "numerik": 0
+                }
+            },
+            {
+                "label": "B",
+                "teks": "Rp80.000",
+                "benar": false,
+                "skor": {
+                    "numerik": 0
+                }
+            },
+            {
+                "label": "C",
+                "teks": "Rp100.000",
+                "benar": true,
+                "skor": {
+                    "numerik": 3
+                }
+            },
+            {
+                "label": "D",
+                "teks": "Rp120.000",
+                "benar": false,
+                "skor": {
+                    "numerik": 0
+                }
+            }
+        ]
+    },
+    {
+        "id": "B038",
+        "type": "bakat",
+        "kategori": "numerik",
+        "skenario": "Perhatikan pola: 2, 6, 18, 54, ...? Angka selanjutnya adalah...",
+        "opsi": [
+            {
+                "label": "A",
+                "teks": "108",
+                "benar": false,
+                "skor": {
+                    "numerik": 0
+                }
+            },
+            {
+                "label": "B",
+                "teks": "162",
+                "benar": true,
+                "skor": {
+                    "numerik": 3
+                }
+            },
+            {
+                "label": "C",
+                "teks": "216",
+                "benar": false,
+                "skor": {
+                    "numerik": 0
+                }
+            },
+            {
+                "label": "D",
+                "teks": "324",
+                "benar": false,
+                "skor": {
+                    "numerik": 0
+                }
+            }
+        ]
+    },
+    {
+        "id": "B039",
+        "type": "bakat",
+        "kategori": "numerik",
+        "skenario": "Nilai ulangan matematika 5 siswa adalah 80, 75, 90, 85, dan 70. Berapa rata-ratanya?",
+        "opsi": [
+            {
+                "label": "A",
+                "teks": "78",
+                "benar": false,
+                "skor": {
+                    "numerik": 0
+                }
+            },
+            {
+                "label": "B",
+                "teks": "80",
+                "benar": true,
+                "skor": {
+                    "numerik": 3
+                }
+            },
+            {
+                "label": "C",
+                "teks": "82",
+                "benar": false,
+                "skor": {
+                    "numerik": 0
+                }
+            },
+            {
+                "label": "D",
+                "teks": "85",
+                "benar": false,
+                "skor": {
+                    "numerik": 0
+                }
+            }
+        ]
+    },
+    {
+        "id": "B040",
+        "type": "bakat",
+        "kategori": "numerik",
+        "skenario": "Sebuah proyek bisa selesai dalam 12 hari jika dikerjakan 4 orang. Jika hanya 3 orang yang bekerja dengan kecepatan sama, berapa hari yang dibutuhkan?",
+        "opsi": [
+            {
+                "label": "A",
+                "teks": "14 hari",
+                "benar": false,
+                "skor": {
+                    "numerik": 0
+                }
+            },
+            {
+                "label": "B",
+                "teks": "15 hari",
+                "benar": false,
+                "skor": {
+                    "numerik": 0
+                }
+            },
+            {
+                "label": "C",
+                "teks": "16 hari",
+                "benar": true,
+                "skor": {
+                    "numerik": 3
+                }
+            },
+            {
+                "label": "D",
+                "teks": "18 hari",
+                "benar": false,
+                "skor": {
+                    "numerik": 0
+                }
+            }
+        ]
+    },
+    {
+        "id": "B041",
+        "type": "bakat",
+        "kategori": "abstrak",
+        "skenario": "Perhatikan urutan bentuk: segitiga tunggal, dua segitiga, tiga segitiga, empat segitiga, ___. Bentuk apa yang selanjutnya?",
+        "opsi": [
+            {
+                "label": "A",
+                "teks": "Tiga segitiga",
+                "benar": false,
+                "skor": {
+                    "abstrak": 0
+                }
+            },
+            {
+                "label": "B",
+                "teks": "Lima segitiga",
+                "benar": true,
+                "skor": {
+                    "abstrak": 3
+                }
+            },
+            {
+                "label": "C",
+                "teks": "Dua segitiga",
+                "benar": false,
+                "skor": {
+                    "abstrak": 0
+                }
+            },
+            {
+                "label": "D",
+                "teks": "Satu segitiga",
+                "benar": false,
+                "skor": {
+                    "abstrak": 0
+                }
+            }
+        ]
+    },
+    {
+        "id": "B042",
+        "type": "bakat",
+        "kategori": "abstrak",
+        "skenario": "Deret berikut mengikuti sebuah aturan: 1, 1, 2, 3, 5, 8, ___. Angka selanjutnya adalah...",
+        "opsi": [
+            {
+                "label": "A",
+                "teks": "10",
+                "benar": false,
+                "skor": {
+                    "abstrak": 0
+                }
+            },
+            {
+                "label": "B",
+                "teks": "11",
+                "benar": false,
+                "skor": {
+                    "abstrak": 0
+                }
+            },
+            {
+                "label": "C",
+                "teks": "13",
+                "benar": true,
+                "skor": {
+                    "abstrak": 3
+                }
+            },
+            {
+                "label": "D",
+                "teks": "15",
+                "benar": false,
+                "skor": {
+                    "abstrak": 0
+                }
+            }
+        ]
+    },
+    {
+        "id": "B043",
+        "type": "bakat",
+        "kategori": "abstrak",
+        "skenario": "Sebuah pola berulang: lingkaran-kotak-segitiga, lingkaran-kotak-segitiga, lingkaran-___? Apa yang seharusnya mengisi bagian kosong?",
+        "opsi": [
+            {
+                "label": "A",
+                "teks": "Kotak",
+                "benar": true,
+                "skor": {
+                    "abstrak": 3
+                }
+            },
+            {
+                "label": "B",
+                "teks": "Segitiga",
+                "benar": false,
+                "skor": {
+                    "abstrak": 0
+                }
+            },
+            {
+                "label": "C",
+                "teks": "Lingkaran",
+                "benar": false,
+                "skor": {
+                    "abstrak": 0
+                }
+            },
+            {
+                "label": "D",
+                "teks": "Bintang",
+                "benar": false,
+                "skor": {
+                    "abstrak": 0
+                }
+            }
+        ]
+    },
+    {
+        "id": "B044",
+        "type": "bakat",
+        "kategori": "abstrak",
+        "skenario": "Sebuah kode mengubah A menjadi 1, B menjadi 2, C menjadi 3, dan seterusnya sesuai urutan abjad. Berdasarkan pola itu, kata 'KAD' menjadi kode apa?",
+        "opsi": [
+            {
+                "label": "A",
+                "teks": "10-1-4",
+                "benar": false,
+                "skor": {
+                    "abstrak": 0
+                }
+            },
+            {
+                "label": "B",
+                "teks": "11-1-4",
+                "benar": true,
+                "skor": {
+                    "abstrak": 3
+                }
+            },
+            {
+                "label": "C",
+                "teks": "11-2-4",
+                "benar": false,
+                "skor": {
+                    "abstrak": 0
+                }
+            },
+            {
+                "label": "D",
+                "teks": "10-2-4",
+                "benar": false,
+                "skor": {
+                    "abstrak": 0
+                }
+            }
+        ]
+    },
+    {
+        "id": "B045",
+        "type": "bakat",
+        "kategori": "abstrak",
+        "skenario": "Pola warna berulang: merah, kuning, kuning, biru, merah, kuning, kuning, biru, ___. Warna apa selanjutnya?",
+        "opsi": [
+            {
+                "label": "A",
+                "teks": "Merah",
+                "benar": true,
+                "skor": {
+                    "abstrak": 3
+                }
+            },
+            {
+                "label": "B",
+                "teks": "Kuning",
+                "benar": false,
+                "skor": {
+                    "abstrak": 0
+                }
+            },
+            {
+                "label": "C",
+                "teks": "Biru",
+                "benar": false,
+                "skor": {
+                    "abstrak": 0
+                }
+            },
+            {
+                "label": "D",
+                "teks": "Hijau",
+                "benar": false,
+                "skor": {
+                    "abstrak": 0
+                }
+            }
+        ]
+    },
+    {
+        "id": "B046",
+        "type": "bakat",
+        "kategori": "spasial",
+        "skenario": "Selembar kertas dilipat dua lalu dilubangi di tengah lipatan. Jika kertas dibuka kembali, ada berapa lubang yang terbentuk?",
+        "opsi": [
+            {
+                "label": "A",
+                "teks": "1",
+                "benar": false,
+                "skor": {
+                    "spasial": 0
+                }
+            },
+            {
+                "label": "B",
+                "teks": "2",
+                "benar": true,
+                "skor": {
+                    "spasial": 3
+                }
+            },
+            {
+                "label": "C",
+                "teks": "3",
+                "benar": false,
+                "skor": {
+                    "spasial": 0
+                }
+            },
+            {
+                "label": "D",
+                "teks": "4",
+                "benar": false,
+                "skor": {
+                    "spasial": 0
+                }
+            }
+        ]
+    },
+    {
+        "id": "B047",
+        "type": "bakat",
+        "kategori": "spasial",
+        "skenario": "Sebuah dadu standar memiliki jumlah titik berlawanan yang totalnya selalu 7. Jika sisi atas menunjukkan angka 2, berapa angka di sisi bawah?",
+        "opsi": [
+            {
+                "label": "A",
+                "teks": "3",
+                "benar": false,
+                "skor": {
+                    "spasial": 0
+                }
+            },
+            {
+                "label": "B",
+                "teks": "4",
+                "benar": false,
+                "skor": {
+                    "spasial": 0
+                }
+            },
+            {
+                "label": "C",
+                "teks": "5",
+                "benar": true,
+                "skor": {
+                    "spasial": 3
+                }
+            },
+            {
+                "label": "D",
+                "teks": "6",
+                "benar": false,
+                "skor": {
+                    "spasial": 0
+                }
+            }
+        ]
+    },
+    {
+        "id": "B048",
+        "type": "bakat",
+        "kategori": "spasial",
+        "skenario": "Sebuah kubus besar disusun dari 27 kubus kecil berukuran sama (3x3x3), lalu seluruh permukaan luarnya dicat merah. Berapa kubus kecil yang sama sekali tidak terkena cat?",
+        "opsi": [
+            {
+                "label": "A",
+                "teks": "0",
+                "benar": false,
+                "skor": {
+                    "spasial": 0
+                }
+            },
+            {
+                "label": "B",
+                "teks": "1",
+                "benar": true,
+                "skor": {
+                    "spasial": 3
+                }
+            },
+            {
+                "label": "C",
+                "teks": "6",
+                "benar": false,
+                "skor": {
+                    "spasial": 0
+                }
+            },
+            {
+                "label": "D",
+                "teks": "8",
+                "benar": false,
+                "skor": {
+                    "spasial": 0
+                }
+            }
+        ]
+    },
+    {
+        "id": "B049",
+        "type": "bakat",
+        "kategori": "spasial",
+        "skenario": "Kamu menghadap ke Utara, lalu berbelok 90 derajat ke kanan, kemudian berbalik arah 180 derajat. Sekarang kamu menghadap ke arah mana?",
+        "opsi": [
+            {
+                "label": "A",
+                "teks": "Utara",
+                "benar": false,
+                "skor": {
+                    "spasial": 0
+                }
+            },
+            {
+                "label": "B",
+                "teks": "Selatan",
+                "benar": false,
+                "skor": {
+                    "spasial": 0
+                }
+            },
+            {
+                "label": "C",
+                "teks": "Timur",
+                "benar": false,
+                "skor": {
+                    "spasial": 0
+                }
+            },
+            {
+                "label": "D",
+                "teks": "Barat",
+                "benar": true,
+                "skor": {
+                    "spasial": 3
+                }
+            }
+        ]
+    },
+    {
+        "id": "B050",
+        "type": "bakat",
+        "kategori": "spasial",
+        "skenario": "Jika bentuk huruf 'F' diputar 180 derajat, bentuk apa yang paling mendekati hasilnya jika dilihat sekilas?",
+        "opsi": [
+            {
+                "label": "A",
+                "teks": "F yang terbalik atas-bawah dan menghadap kiri",
+                "benar": true,
+                "skor": {
+                    "spasial": 3
+                }
+            },
+            {
+                "label": "B",
+                "teks": "F yang tetap sama persis",
+                "benar": false,
+                "skor": {
+                    "spasial": 0
+                }
+            },
+            {
+                "label": "C",
+                "teks": "Huruf L",
+                "benar": false,
+                "skor": {
+                    "spasial": 0
+                }
+            },
+            {
+                "label": "D",
+                "teks": "Huruf E",
+                "benar": false,
+                "skor": {
+                    "spasial": 0
+                }
+            }
+        ]
+    }
+]
